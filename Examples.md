@@ -2,4 +2,4 @@
 
   * Get the latest version of Go:
 
-   `html2data https://golang.org/dl/ 'h3#stable + div h2:get(1)'`
+   `html2data https://go.dev/dl/ 'div.toggleVisible:attr(id):get(1)'`
